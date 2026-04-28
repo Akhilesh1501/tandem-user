@@ -7,7 +7,7 @@ import AuthProvider from './context/AuthProvider'
 
 ReactDOM.createRoot(document.getElementById('root')).render(
   <AuthProvider>
-    <BrowserRouter>
+    <BrowserRouter basename="/tandem-user">
       <App />
     </BrowserRouter>
   </AuthProvider>
